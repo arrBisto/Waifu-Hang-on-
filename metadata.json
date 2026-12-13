@@ -1,0 +1,6 @@
+{
+  "name": "Waifu Hang-On",
+  "description": "High-speed anime pseudo-3D motorcycle arcade racer featuring the Apex-07 Demon rider, four color-graded stages, gyroscope & touch controls, garage upgrades, and custom control editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

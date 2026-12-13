@@ -1,0 +1,46 @@
+[
+  {
+    "id": "apex_07_bike",
+    "name": "APEX-07 DEMON",
+    "cost": 0,
+    "topSpeedMph": 212,
+    "accel": 1.0,
+    "handling": 1.0,
+    "nosPower": 1.0,
+    "accentHex": "#FF2438",
+    "description": "Signature twin-exhaust cyber superbike draped in glowing crimson carbon."
+  },
+  {
+    "id": "sakura_phantom",
+    "name": "SAKURA PHANTOM",
+    "cost": 3200,
+    "topSpeedMph": 222,
+    "accel": 1.08,
+    "handling": 1.06,
+    "nosPower": 1.04,
+    "accentHex": "#FF68B4",
+    "description": "Featherweight coastal touge blade with razor turn-in and high-rev pull."
+  },
+  {
+    "id": "jade_tempest",
+    "name": "JADE TEMPEST",
+    "cost": 5800,
+    "topSpeedMph": 230,
+    "accel": 1.12,
+    "handling": 1.14,
+    "nosPower": 1.1,
+    "accentHex": "#28FF9C",
+    "description": "Aero-carved forest weapon engineered to stay glued at 200+ MPH."
+  },
+  {
+    "id": "hellfire_omega",
+    "name": "HELLFIRE OMEGA",
+    "cost": 9500,
+    "topSpeedMph": 244,
+    "accel": 1.2,
+    "handling": 1.16,
+    "nosPower": 1.25,
+    "accentHex": "#FF6D1A",
+    "description": "Unrestricted wasteland prototype with overdrive plasma injectors."
+  }
+]

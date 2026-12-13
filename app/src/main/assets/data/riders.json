@@ -1,0 +1,42 @@
+[
+  {
+    "id": "apex_demon",
+    "name": "07 / DEMON",
+    "title": "Crimson Apex Sovereign",
+    "cost": 0,
+    "gripBonus": 0.08,
+    "nosGainBonus": 0.12,
+    "accentHex": "#FF2438",
+    "description": "Balanced demonic precision with rapid knee-down recovery and fierce NOS charge."
+  },
+  {
+    "id": "kurohana",
+    "name": "KUROHANA",
+    "title": "Night Blossom Drift",
+    "cost": 2500,
+    "gripBonus": 0.04,
+    "nosGainBonus": 0.25,
+    "accentHex": "#FF5EA8",
+    "description": "Built for drift chains—converts every sideways slide into blistering nitro."
+  },
+  {
+    "id": "valkyrie_x",
+    "name": "VALKYRIE-X",
+    "title": "Neon Interceptor",
+    "cost": 4500,
+    "gripBonus": 0.16,
+    "nosGainBonus": 0.06,
+    "accentHex": "#00E5FF",
+    "description": "Ice-cold cornering authority that holds extreme lean angles on tight hairpins."
+  },
+  {
+    "id": "kitsune_zero",
+    "name": "KITSUNE-0",
+    "title": "Inferno Spirit",
+    "cost": 7000,
+    "gripBonus": 0.14,
+    "nosGainBonus": 0.22,
+    "accentHex": "#FFAA22",
+    "description": "Elite shrine-circuit outlaw tuned for relentless overdrive top-speed runs."
+  }
+]

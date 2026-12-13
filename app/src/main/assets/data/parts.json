@@ -1,0 +1,57 @@
+[
+  {
+    "id": "stock_exhaust",
+    "name": "OEM Dual Pipe",
+    "slot": "EXHAUST",
+    "cost": 0,
+    "speedBonus": 0.0,
+    "accelBonus": 0.0,
+    "gripBonus": 0.0,
+    "nosBonus": 0.0,
+    "description": "Balanced factory twin muffler setup."
+  },
+  {
+    "id": "demon_titanium",
+    "name": "Demon Ti-R Exhaust",
+    "slot": "EXHAUST",
+    "cost": 1600,
+    "speedBonus": 8.0,
+    "accelBonus": 0.08,
+    "gripBonus": 0.0,
+    "nosBonus": 0.06,
+    "description": "Free-flowing titanium pipes that spit crimson overdrive flames."
+  },
+  {
+    "id": "carbon_winglets",
+    "name": "Apex Aero Winglets",
+    "slot": "AERO",
+    "cost": 2200,
+    "speedBonus": 4.0,
+    "accelBonus": 0.04,
+    "gripBonus": 0.1,
+    "nosBonus": 0.0,
+    "description": "Aggressive front dive-planes boosting knee-down stability."
+  },
+  {
+    "id": "overdrive_ecu",
+    "name": "Hellgate ECU Flash",
+    "slot": "ECU",
+    "cost": 3000,
+    "speedBonus": 12.0,
+    "accelBonus": 0.12,
+    "gripBonus": 0.0,
+    "nosBonus": 0.15,
+    "description": "Removes top-gear limiter and supercharges nitro injection timing."
+  },
+  {
+    "id": "slick_compounds",
+    "name": "Track Slick Tires",
+    "slot": "TIRES",
+    "cost": 2600,
+    "speedBonus": 2.0,
+    "accelBonus": 0.06,
+    "gripBonus": 0.16,
+    "nosBonus": 0.0,
+    "description": "Soft-shoulder racing slicks built for maximum lean angles."
+  }
+]

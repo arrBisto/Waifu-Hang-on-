@@ -1,0 +1,42 @@
+[
+  {
+    "id": "engine",
+    "name": "ENGINE",
+    "maxLevel": 5,
+    "baseCost": 600,
+    "costStep": 500,
+    "description": "Increases top speed & throttle pull."
+  },
+  {
+    "id": "tires",
+    "name": "TIRES",
+    "maxLevel": 5,
+    "baseCost": 500,
+    "costStep": 450,
+    "description": "Raises cornering grip & max safe lean angle."
+  },
+  {
+    "id": "aero",
+    "name": "AERO",
+    "maxLevel": 5,
+    "baseCost": 550,
+    "costStep": 475,
+    "description": "Cuts high-speed drag & steadies centrifugal drift."
+  },
+  {
+    "id": "nos",
+    "name": "NOS",
+    "maxLevel": 5,
+    "baseCost": 650,
+    "costStep": 525,
+    "description": "Bigger nitro tank, faster charge & stronger boost kick."
+  },
+  {
+    "id": "lighting",
+    "name": "LIGHTING",
+    "maxLevel": 5,
+    "baseCost": 450,
+    "costStep": 380,
+    "description": "Unlocks brighter headlight cone, neon underglow & pulse trails."
+  }
+]
